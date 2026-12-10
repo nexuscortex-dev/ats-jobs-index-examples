@@ -1,0 +1,36 @@
+name: Refresh weekly ATS sample
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest public sample and stats
+        run: |
+          mkdir -p data
+          curl -fsSL -H 'User-Agent: Mozilla/5.0' \
+            https://ats-index-worker.zhongyuanjia-uni.workers.dev/public/weekly-sample.csv \
+            -o data/weekly-sample.csv
+          curl -fsSL -H 'User-Agent: Mozilla/5.0' \
+            https://ats-index-worker.zhongyuanjia-uni.workers.dev/public/stats.json \
+            -o data/stats.json
+          python3 examples/analyze_sample_csv.py
+      - name: Commit refreshed sample
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weekly-sample.csv data/stats.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "data: refresh weekly ATS sample and index stats"
+            git push
+          fi

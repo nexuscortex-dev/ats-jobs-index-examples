@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+fast_growing_companies.csv
+.DS_Store
