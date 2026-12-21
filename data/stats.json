@@ -1,792 +1,792 @@
 {
-  "version": "2026-12-14-6642c876ca0a",
-  "builtAt": "2026-12-14T03:13:16.106Z",
-  "totalJobs": 409691,
-  "totalCompanies": 27355,
+  "version": "2026-12-21-5fd5a44fe5ef",
+  "builtAt": "2026-12-21T03:11:59.161Z",
+  "totalJobs": 472461,
+  "totalCompanies": 29112,
   "byAts": {
-    "ashby": 39256,
-    "greenhouse": 61831,
-    "lever": 23152,
-    "personio": 20522,
-    "pinpoint": 6703,
-    "recruitee": 33115,
-    "smartrecruiters": 163742,
-    "teamtailor": 39803,
-    "workable": 8568,
-    "workday": 12999
+    "ashby": 38732,
+    "greenhouse": 54168,
+    "lever": 25723,
+    "personio": 20928,
+    "pinpoint": 7653,
+    "recruitee": 32646,
+    "smartrecruiters": 188353,
+    "teamtailor": 42966,
+    "workable": 11383,
+    "workday": 49909
   },
   "countries": [
     {
       "country": "US",
-      "jobs": 159576
-    },
-    {
-      "country": "GB",
-      "jobs": 27675
+      "jobs": 188066
     },
     {
       "country": "DE",
-      "jobs": 27240
+      "jobs": 30788
+    },
+    {
+      "country": "GB",
+      "jobs": 27727
     },
     {
       "country": "FR",
-      "jobs": 23523
+      "jobs": 24772
     },
     {
       "country": "IN",
-      "jobs": 19661
+      "jobs": 22828
     },
     {
       "country": "NL",
-      "jobs": 18841
+      "jobs": 18621
     },
     {
       "country": "CA",
-      "jobs": 11197
+      "jobs": 12917
     },
     {
       "country": "SE",
-      "jobs": 7478
+      "jobs": 8971
     },
     {
       "country": "ES",
-      "jobs": 6372
+      "jobs": 6593
     },
     {
       "country": "AU",
-      "jobs": 5842
+      "jobs": 6441
     },
     {
       "country": "IT",
-      "jobs": 3802
+      "jobs": 4028
     },
     {
       "country": "PL",
-      "jobs": 3586
-    },
-    {
-      "country": "BE",
-      "jobs": 3129
+      "jobs": 3750
     },
     {
       "country": "SG",
-      "jobs": 2964
+      "jobs": 3705
     },
     {
       "country": "PH",
-      "jobs": 2909
+      "jobs": 3464
+    },
+    {
+      "country": "BE",
+      "jobs": 3308
     },
     {
       "country": "BR",
-      "jobs": 2715
-    },
-    {
-      "country": "CH",
-      "jobs": 2679
+      "jobs": 3148
     },
     {
       "country": "MX",
-      "jobs": 2413
+      "jobs": 3004
+    },
+    {
+      "country": "CH",
+      "jobs": 2790
     },
     {
       "country": "AT",
-      "jobs": 2280
-    },
-    {
-      "country": "PT",
-      "jobs": 1915
-    },
-    {
-      "country": "AE",
-      "jobs": 1708
-    },
-    {
-      "country": "CN",
-      "jobs": 1643
-    },
-    {
-      "country": "NO",
-      "jobs": 1589
-    },
-    {
-      "country": "JP",
-      "jobs": 1579
-    },
-    {
-      "country": "DK",
-      "jobs": 1458
-    },
-    {
-      "country": "FI",
-      "jobs": 1450
-    },
-    {
-      "country": "IE",
-      "jobs": 1373
-    },
-    {
-      "country": "MY",
-      "jobs": 1318
+      "jobs": 2326
     },
     {
       "country": "ID",
-      "jobs": 1314
+      "jobs": 2278
     },
     {
-      "country": "SA",
-      "jobs": 1311
+      "country": "JP",
+      "jobs": 2085
     },
     {
-      "country": "CO",
-      "jobs": 1068
+      "country": "AE",
+      "jobs": 2005
+    },
+    {
+      "country": "CN",
+      "jobs": 1954
+    },
+    {
+      "country": "MY",
+      "jobs": 1936
+    },
+    {
+      "country": "NO",
+      "jobs": 1925
+    },
+    {
+      "country": "PT",
+      "jobs": 1853
+    },
+    {
+      "country": "FI",
+      "jobs": 1743
+    },
+    {
+      "country": "DK",
+      "jobs": 1673
+    },
+    {
+      "country": "IE",
+      "jobs": 1616
     },
     {
       "country": "GR",
-      "jobs": 1028
+      "jobs": 1540
     },
     {
-      "country": "NZ",
-      "jobs": 975
-    },
-    {
-      "country": "IL",
-      "jobs": 933
-    },
-    {
-      "country": "ZA",
-      "jobs": 877
+      "country": "CO",
+      "jobs": 1314
     },
     {
       "country": "RO",
-      "jobs": 836
+      "jobs": 1304
+    },
+    {
+      "country": "NZ",
+      "jobs": 1069
+    },
+    {
+      "country": "SA",
+      "jobs": 1061
+    },
+    {
+      "country": "ZA",
+      "jobs": 959
     },
     {
       "country": "AR",
-      "jobs": 805
+      "jobs": 939
     },
     {
-      "country": "NG",
-      "jobs": 758
-    },
-    {
-      "country": "UA",
-      "jobs": 751
-    },
-    {
-      "country": "LT",
-      "jobs": 735
+      "country": "IL",
+      "jobs": 903
     },
     {
       "country": "HU",
-      "jobs": 709
-    },
-    {
-      "country": "VN",
-      "jobs": 699
+      "jobs": 875
     },
     {
       "country": "CZ",
-      "jobs": 697
+      "jobs": 857
     },
     {
-      "country": "HK",
-      "jobs": 693
+      "country": "VN",
+      "jobs": 831
+    },
+    {
+      "country": "NG",
+      "jobs": 804
     },
     {
       "country": "PE",
-      "jobs": 660
-    },
-    {
-      "country": "LB",
-      "jobs": 623
-    },
-    {
-      "country": "EG",
-      "jobs": 569
-    },
-    {
-      "country": "KR",
-      "jobs": 569
-    },
-    {
-      "country": "QA",
-      "jobs": 567
-    },
-    {
-      "country": "CL",
-      "jobs": 559
-    },
-    {
-      "country": "TH",
-      "jobs": 531
+      "jobs": 791
     },
     {
       "country": "BG",
-      "jobs": 519
+      "jobs": 787
+    },
+    {
+      "country": "TH",
+      "jobs": 783
+    },
+    {
+      "country": "LT",
+      "jobs": 781
+    },
+    {
+      "country": "EG",
+      "jobs": 699
+    },
+    {
+      "country": "UA",
+      "jobs": 699
+    },
+    {
+      "country": "HK",
+      "jobs": 691
+    },
+    {
+      "country": "KR",
+      "jobs": 638
     },
     {
       "country": "MA",
-      "jobs": 516
+      "jobs": 626
     },
     {
-      "country": "TW",
-      "jobs": 404
+      "country": "QA",
+      "jobs": 509
+    },
+    {
+      "country": "CL",
+      "jobs": 493
     },
     {
       "country": "TR",
-      "jobs": 396
+      "jobs": 447
     },
     {
       "country": "PK",
-      "jobs": 395
+      "jobs": 445
     },
     {
-      "country": "SK",
-      "jobs": 367
+      "country": "TW",
+      "jobs": 421
     },
     {
       "country": "CY",
-      "jobs": 366
+      "jobs": 408
     },
     {
-      "country": "BH",
-      "jobs": 344
-    },
-    {
-      "country": "LU",
-      "jobs": 329
-    },
-    {
-      "country": "RS",
-      "jobs": 286
-    },
-    {
-      "country": "KE",
-      "jobs": 283
-    },
-    {
-      "country": "LV",
-      "jobs": 242
-    },
-    {
-      "country": "MT",
-      "jobs": 239
-    },
-    {
-      "country": "GE",
-      "jobs": 235
-    },
-    {
-      "country": "EE",
-      "jobs": 233
-    },
-    {
-      "country": "HR",
-      "jobs": 227
-    },
-    {
-      "country": "LK",
-      "jobs": 209
-    },
-    {
-      "country": "EC",
-      "jobs": 198
-    },
-    {
-      "country": "TN",
-      "jobs": 177
-    },
-    {
-      "country": "CR",
-      "jobs": 162
-    },
-    {
-      "country": "European Union",
-      "jobs": 158
+      "country": "SK",
+      "jobs": 399
     },
     {
       "country": "GT",
-      "jobs": 146
+      "jobs": 358
+    },
+    {
+      "country": "RS",
+      "jobs": 347
+    },
+    {
+      "country": "LU",
+      "jobs": 336
+    },
+    {
+      "country": "LK",
+      "jobs": 287
+    },
+    {
+      "country": "BH",
+      "jobs": 286
+    },
+    {
+      "country": "EC",
+      "jobs": 282
+    },
+    {
+      "country": "CR",
+      "jobs": 264
+    },
+    {
+      "country": "LV",
+      "jobs": 264
+    },
+    {
+      "country": "MT",
+      "jobs": 260
+    },
+    {
+      "country": "EE",
+      "jobs": 255
+    },
+    {
+      "country": "LB",
+      "jobs": 231
+    },
+    {
+      "country": "GE",
+      "jobs": 220
+    },
+    {
+      "country": "HR",
+      "jobs": 220
     },
     {
       "country": "KZ",
-      "jobs": 145
+      "jobs": 190
     },
     {
-      "country": "MU",
-      "jobs": 130
+      "country": "KE",
+      "jobs": 186
     },
     {
-      "country": "UY",
-      "jobs": 126
+      "country": "European Union",
+      "jobs": 180
     },
     {
       "country": "PR",
-      "jobs": 120
-    },
-    {
-      "country": "BD",
-      "jobs": 116
-    },
-    {
-      "country": "JO",
-      "jobs": 113
-    },
-    {
-      "country": "DO",
-      "jobs": 110
-    },
-    {
-      "country": "PA",
-      "jobs": 93
-    },
-    {
-      "country": "SI",
-      "jobs": 93
+      "jobs": 146
     },
     {
       "country": "SV",
-      "jobs": 86
+      "jobs": 137
     },
     {
-      "country": "KW",
-      "jobs": 79
+      "country": "BD",
+      "jobs": 122
     },
     {
-      "country": "DZ",
-      "jobs": 74
+      "country": "UY",
+      "jobs": 122
+    },
+    {
+      "country": "DO",
+      "jobs": 121
+    },
+    {
+      "country": "PA",
+      "jobs": 117
+    },
+    {
+      "country": "MU",
+      "jobs": 109
+    },
+    {
+      "country": "TN",
+      "jobs": 106
+    },
+    {
+      "country": "JO",
+      "jobs": 105
+    },
+    {
+      "country": "SI",
+      "jobs": 99
+    },
+    {
+      "country": "NI",
+      "jobs": 73
     },
     {
       "country": "IQ",
       "jobs": 72
     },
     {
-      "country": "OM",
-      "jobs": 72
-    },
-    {
-      "country": "AM",
+      "country": "RU",
       "jobs": 69
     },
     {
       "country": "GH",
-      "jobs": 68
+      "jobs": 67
     },
     {
-      "country": "TT",
-      "jobs": 65
+      "country": "AM",
+      "jobs": 66
     },
     {
-      "country": "CI",
-      "jobs": 62
-    },
-    {
-      "country": "RU",
-      "jobs": 61
-    },
-    {
-      "country": "MD",
-      "jobs": 56
-    },
-    {
-      "country": "GI",
-      "jobs": 53
-    },
-    {
-      "country": "AL",
-      "jobs": 48
-    },
-    {
-      "country": "NP",
-      "jobs": 48
+      "country": "AZ",
+      "jobs": 59
     },
     {
       "country": "HN",
-      "jobs": 44
+      "jobs": 59
+    },
+    {
+      "country": "CI",
+      "jobs": 58
+    },
+    {
+      "country": "GI",
+      "jobs": 54
+    },
+    {
+      "country": "NP",
+      "jobs": 53
+    },
+    {
+      "country": "IS",
+      "jobs": 51
+    },
+    {
+      "country": "DZ",
+      "jobs": 49
+    },
+    {
+      "country": "MD",
+      "jobs": 47
     },
     {
       "country": "SR",
+      "jobs": 45
+    },
+    {
+      "country": "TT",
+      "jobs": 45
+    },
+    {
+      "country": "VE",
+      "jobs": 45
+    },
+    {
+      "country": "KH",
       "jobs": 44
-    },
-    {
-      "country": "XK",
-      "jobs": 41
-    },
-    {
-      "country": "XX",
-      "jobs": 41
     }
   ],
   "remote": {
-    "true": 43302,
-    "false": 256585,
-    "unknown": 109804,
-    "ratioKnown": 0.1444
+    "true": 47595,
+    "false": 285244,
+    "unknown": 139622,
+    "ratioKnown": 0.143
   },
   "topHiringGrowth": [
     {
       "ats": "smartrecruiters",
+      "companySlug": "dominos",
+      "company": "Domino's",
+      "openJobs": 1493,
+      "newJobs7d": 1493
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "aecom2",
+      "company": "AECOM",
+      "openJobs": 800,
+      "newJobs7d": 787
+    },
+    {
+      "ats": "smartrecruiters",
       "companySlug": "accorhotel",
       "company": "AccorHotel",
-      "openJobs": 2000,
-      "newJobs7d": 910
+      "openJobs": 1700,
+      "newJobs7d": 762
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "boschgroup",
+      "company": "Bosch Group",
+      "openJobs": 1700,
+      "newJobs7d": 596
+    },
+    {
+      "ats": "teamtailor",
+      "companySlug": "eworgmbh",
+      "company": "EWOR GmbH",
+      "openJobs": 500,
+      "newJobs7d": 500
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "abbvie",
+      "company": "AbbVie",
+      "openJobs": 800,
+      "newJobs7d": 458
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "jysk",
       "company": "JYSK",
       "openJobs": 2000,
-      "newJobs7d": 492
+      "newJobs7d": 452
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "veoliaenvironnementsa",
-      "company": "Veolia Environnement SA",
-      "openJobs": 2000,
-      "newJobs7d": 364
+      "companySlug": "eurofins",
+      "company": "Eurofins",
+      "openJobs": 400,
+      "newJobs7d": 400
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "cityofnewyork",
+      "company": "City of New York",
+      "openJobs": 1300,
+      "newJobs7d": 355
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "turnertownsend",
+      "company": "Turner & Townsend",
+      "openJobs": 800,
+      "newJobs7d": 307
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "northwesternmedicine",
       "company": "Northwestern Memorial Healthcare",
-      "openJobs": 1420,
-      "newJobs7d": 335
+      "openJobs": 900,
+      "newJobs7d": 298
     },
     {
-      "ats": "workday",
-      "companySlug": "mysrhs/srhs",
-      "company": "Singing River Health System Gulfport",
-      "openJobs": 389,
+      "ats": "smartrecruiters",
+      "companySlug": "afry",
+      "company": "AFRY",
+      "openJobs": 1114,
       "newJobs7d": 277
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "sgs",
       "company": "SGS",
-      "openJobs": 2000,
-      "newJobs7d": 244
+      "openJobs": 1400,
+      "newJobs7d": 274
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "nationalvision1",
-      "company": "National Vision",
-      "openJobs": 930,
-      "newJobs7d": 214
+      "companySlug": "citycountyhealthcaregroupltd",
+      "company": "City and County Healthcare Group Ltd",
+      "openJobs": 337,
+      "newJobs7d": 268
     },
     {
-      "ats": "workday",
-      "companySlug": "monolithicpower/mps_careers",
-      "company": "Monolithic Power Systems Inc.",
-      "openJobs": 256,
-      "newJobs7d": 210
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "ramboll3",
-      "company": "Ramboll",
-      "openJobs": 1038,
-      "newJobs7d": 206
-    },
-    {
-      "ats": "workday",
-      "companySlug": "shhotelsandresorts/shg",
-      "company": "TR Mission Management LLC",
-      "openJobs": 320,
-      "newJobs7d": 200
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "eworgmbh",
-      "company": "EWOR GmbH",
-      "openJobs": 200,
-      "newJobs7d": 200
+      "ats": "pinpoint",
+      "companySlug": "americanveterinarygroup",
+      "company": "americanveterinarygroup",
+      "openJobs": 283,
+      "newJobs7d": 237
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "wshgroup",
-      "company": "WSH Group",
-      "openJobs": 834,
-      "newJobs7d": 187
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "hrdpt",
-      "company": "HR Dpt.",
-      "openJobs": 169,
-      "newJobs7d": 169
-    },
-    {
-      "ats": "workday",
-      "companySlug": "rfcuny/rfcuny",
-      "company": "RFCUNY Research Foundation of the City University of New York",
-      "openJobs": 196,
-      "newJobs7d": 168
+      "companySlug": "soprasteria1",
+      "company": "Sopra Steria",
+      "openJobs": 400,
+      "newJobs7d": 221
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "hmgroup",
       "company": "H&M Group",
-      "openJobs": 1441,
-      "newJobs7d": 161
+      "openJobs": 1376,
+      "newJobs7d": 217
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "henryfordhealth1",
+      "company": "Henry Ford Health",
+      "openJobs": 200,
+      "newJobs7d": 200
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "securitas",
       "company": "Securitas",
-      "openJobs": 1207,
-      "newJobs7d": 155
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "ecareer-1697612735",
-      "company": "Nordic Investin Group",
-      "openJobs": 161,
-      "newJobs7d": 151
-    },
-    {
-      "ats": "workday",
-      "companySlug": "americareny/americare_careers",
-      "company": "MEDPACK LLC",
-      "openJobs": 198,
-      "newJobs7d": 142
-    },
-    {
-      "ats": "ashby",
-      "companySlug": "nabihealth",
-      "company": "nabihealth",
-      "openJobs": 146,
-      "newJobs7d": 137
+      "openJobs": 194,
+      "newJobs7d": 194
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "sia",
-      "company": "Sia",
-      "openJobs": 520,
-      "newJobs7d": 135
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "lovisacareers",
-      "company": "Lovisa",
-      "openJobs": 200,
-      "newJobs7d": 126
+      "companySlug": "nationalvision1",
+      "company": "National Vision",
+      "openJobs": 883,
+      "newJobs7d": 182
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "rexel1",
-      "company": "REXEL",
-      "openJobs": 769,
-      "newJobs7d": 125
+      "companySlug": "hrdpt",
+      "company": "HR Dpt.",
+      "openJobs": 171,
+      "newJobs7d": 171
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "assystem",
-      "company": "ASSYSTEM",
-      "openJobs": 1017,
-      "newJobs7d": 122
+      "companySlug": "wshgroup",
+      "company": "WSH Group",
+      "openJobs": 848,
+      "newJobs7d": 168
     },
     {
-      "ats": "workday",
-      "companySlug": "andersen/andersen_external_career_site",
-      "company": "RMF Renewal by Andersen LLC",
-      "openJobs": 156,
-      "newJobs7d": 121
+      "ats": "smartrecruiters",
+      "companySlug": "ramboll3",
+      "company": "Ramboll",
+      "openJobs": 1080,
+      "newJobs7d": 167
+    },
+    {
+      "ats": "lever",
+      "companySlug": "jobgether",
+      "company": "jobgether",
+      "openJobs": 163,
+      "newJobs7d": 162
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "vattenfall",
+      "company": "Vattenfall",
+      "openJobs": 302,
+      "newJobs7d": 161
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "entain",
+      "company": "Entain",
+      "openJobs": 245,
+      "newJobs7d": 158
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "continental",
+      "company": "Continental",
+      "openJobs": 548,
+      "newJobs7d": 156
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "dreessommerse",
+      "company": "Drees & Sommer SE",
+      "openJobs": 900,
+      "newJobs7d": 149
+    },
+    {
+      "ats": "greenhouse",
+      "companySlug": "guidepostmontessori",
+      "company": "Guidepost Montessori",
+      "openJobs": 168,
+      "newJobs7d": 148
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "wabtec",
+      "company": "Wabtec",
+      "openJobs": 661,
+      "newJobs7d": 147
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "bertelsmann-jobs",
+      "company": "Bertelsmann-Jobs",
+      "openJobs": 190,
+      "newJobs7d": 139
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "cima2",
+      "company": "CIMA+",
+      "openJobs": 601,
+      "newJobs7d": 138
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "greeneking",
+      "company": "Greene King",
+      "openJobs": 291,
+      "newJobs7d": 134
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "meritis",
+      "company": "Meritis",
+      "openJobs": 133,
+      "newJobs7d": 132
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "metromakro",
       "company": "METRO/MAKRO",
-      "openJobs": 1511,
-      "newJobs7d": 115
+      "openJobs": 1477,
+      "newJobs7d": 130
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "expeditors",
-      "company": "Expeditors",
-      "openJobs": 567,
+      "companySlug": "nielseniq",
+      "company": "NielsenIQ",
+      "openJobs": 193,
+      "newJobs7d": 118
+    },
+    {
+      "ats": "workable",
+      "companySlug": "stranger-soccer-1",
+      "company": "stranger-soccer-1",
+      "openJobs": 125,
+      "newJobs7d": 114
+    },
+    {
+      "ats": "greenhouse",
+      "companySlug": "marksman",
+      "company": "Marksman Security LLC",
+      "openJobs": 275,
+      "newJobs7d": 113
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "coliseefrance",
+      "company": "Colisée France",
+      "openJobs": 800,
+      "newJobs7d": 111
+    },
+    {
+      "ats": "teamtailor",
+      "companySlug": "made",
+      "company": "MADE",
+      "openJobs": 128,
+      "newJobs7d": 111
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "raisingcanes",
+      "company": "Raising Cane's",
+      "openJobs": 193,
+      "newJobs7d": 110
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "jobsforhumanity",
+      "company": "Jobs for Humanity",
+      "openJobs": 900,
       "newJobs7d": 108
     },
     {
-      "ats": "workday",
-      "companySlug": "forvismazarsuk/fm_1",
-      "company": "Forvis Mazars LLP",
-      "openJobs": 131,
+      "ats": "smartrecruiters",
+      "companySlug": "rexel1",
+      "company": "REXEL",
+      "openJobs": 761,
+      "newJobs7d": 106
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "deangelocontractingservices",
+      "company": "DeAngelo Contracting Services",
+      "openJobs": 330,
+      "newJobs7d": 106
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "primark",
+      "company": "Primark",
+      "openJobs": 558,
+      "newJobs7d": 104
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "sixt",
+      "company": "SIXT",
+      "openJobs": 500,
       "newJobs7d": 104
     },
     {
       "ats": "smartrecruiters",
       "companySlug": "dungarvin",
       "company": "Dungarvin",
-      "openJobs": 346,
-      "newJobs7d": 102
+      "openJobs": 338,
+      "newJobs7d": 104
     },
     {
       "ats": "smartrecruiters",
-      "companySlug": "rrdonnelley",
-      "company": "RR Donnelley",
-      "openJobs": 616,
+      "companySlug": "intuitive",
+      "company": "Intuitive",
+      "openJobs": 831,
+      "newJobs7d": 103
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "awpsafety",
+      "company": "AWP Safety",
+      "openJobs": 204,
+      "newJobs7d": 103
+    },
+    {
+      "ats": "smartrecruiters",
+      "companySlug": "smithsgroup2",
+      "company": "Smiths Group",
+      "openJobs": 300,
       "newJobs7d": 101
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "sctsolutions",
-      "company": "SCT Solutions",
-      "openJobs": 100,
-      "newJobs7d": 100
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "cbre-hv",
-      "company": "CBRE HV",
-      "openJobs": 683,
-      "newJobs7d": 96
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "made",
-      "company": "MADE",
-      "openJobs": 100,
-      "newJobs7d": 96
-    },
-    {
-      "ats": "workday",
-      "companySlug": "pointquestgroup/nyman_careers",
-      "company": "Nyman Associates, Inc.",
-      "openJobs": 135,
-      "newJobs7d": 94
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "citycountyhealthcaregroupltd",
-      "company": "City and County Healthcare Group Ltd",
-      "openJobs": 1088,
-      "newJobs7d": 93
-    },
-    {
-      "ats": "greenhouse",
-      "companySlug": "allcareers",
-      "company": "Cortica - Neurodevelopmental",
-      "openJobs": 94,
-      "newJobs7d": 93
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "continental",
-      "company": "Continental",
-      "openJobs": 540,
-      "newJobs7d": 92
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "artelia",
-      "company": "Artelia",
-      "openJobs": 485,
-      "newJobs7d": 92
-    },
-    {
-      "ats": "workday",
-      "companySlug": "boydcorp/boyd_careers",
-      "company": "Boyd Thermal Solutions Inc.",
-      "openJobs": 128,
-      "newJobs7d": 91
-    },
-    {
-      "ats": "teamtailor",
-      "companySlug": "seven",
-      "company": "Baar",
-      "openJobs": 108,
-      "newJobs7d": 91
-    },
-    {
-      "ats": "workday",
-      "companySlug": "amerisbank/ameris_bank_careers",
-      "company": "Ameris Bank",
-      "openJobs": 121,
-      "newJobs7d": 90
-    },
-    {
-      "ats": "lever",
-      "companySlug": "jobgether",
-      "company": "jobgether",
-      "openJobs": 90,
-      "newJobs7d": 90
-    },
-    {
-      "ats": "recruitee",
-      "companySlug": "cordesconsulting",
-      "company": "Cordes Consulting GmbH",
-      "openJobs": 90,
-      "newJobs7d": 90
-    },
-    {
-      "ats": "workday",
-      "companySlug": "carislifesciences/cls",
-      "company": "Caris MPI, Inc.",
-      "openJobs": 151,
-      "newJobs7d": 88
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "nbcuniversal3",
-      "company": "NBCUniversal",
-      "openJobs": 444,
-      "newJobs7d": 87
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "primark",
-      "company": "Primark",
-      "openJobs": 593,
-      "newJobs7d": 86
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "sikaag",
-      "company": "Sika AG",
-      "openJobs": 703,
-      "newJobs7d": 85
-    },
-    {
-      "ats": "workday",
-      "companySlug": "multimatic/mmec",
-      "company": "Multimatic",
-      "openJobs": 107,
-      "newJobs7d": 85
-    },
-    {
-      "ats": "workday",
-      "companySlug": "mdtkangaroo/minimedcareers",
-      "company": "USA-MiniMed Distribution Corp. 1018",
-      "openJobs": 188,
-      "newJobs7d": 83
-    },
-    {
-      "ats": "workday",
-      "companySlug": "vantive/vantive",
-      "company": "8421 Gambro Dasco SpA ITA",
-      "openJobs": 166,
-      "newJobs7d": 81
-    },
-    {
-      "ats": "smartrecruiters",
-      "companySlug": "syngentagroup",
-      "company": "Syngenta Group",
-      "openJobs": 473,
-      "newJobs7d": 80
     }
   ],
   "quality": {
-    "totalJobs": 409691,
+    "totalJobs": 472461,
     "salaryZeroRows": 0,
     "remoteHybridConflictRows": 0,
     "duplicateUrlRows": 0,
     "nullCompanyRows": 0,
     "nullCompanyRate": 0,
-    "countryFillRate": 0.9184190035905109,
-    "companyDomainRows": 335898,
-    "companyDomainFillRate": 0.8198813251938656,
-    "agencyRows": 7117,
-    "salaryAnnualFillRate": 0.10320461030386316,
+    "countryFillRate": 0.902724246022423,
+    "companyDomainRows": 374716,
+    "companyDomainFillRate": 0.7931151989264722,
+    "agencyRows": 7252,
+    "salaryAnnualFillRate": 0.09103820209498774,
     "invalidSalaryRangeRows": 0
   }
 }
